@@ -3,417 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monumenti e Centri Storico di Trapani</title>
+    <title>Monumenti - Centro Storico Trapani</title>
     <style>
-        :root {
-            --primary-color: #1a365d;
-            --secondary-color: #2b6cb0;
-            --accent-color: #319795;
-            --bg-color: #f7fafc;
-            --text-color: #2d3748;
-            --card-bg: #ffffff;
-            --border-color: #e2e8f0;
-        }
-
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
+            font-family: Arial, sans-serif;
             line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        header {
-            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-            color: white;
-            text-align: center;
-            padding: 3rem 1rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-            letter-spacing: 1px;
-        }
-
-        header p {
-            margin-top: 0.5rem;
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-
-        .container {
-            max-width: 1200px;
+            color: #333;
+            max-width: 900px;
             margin: 0 auto;
-            padding: 2rem 1rem;
+            padding: 20px;
+            background-color: #f9f9f9;
         }
-
-        h2.section-title {
-            color: var(--primary-color);
-            border-bottom: 3px solid var(--accent-color);
-            padding-bottom: 0.5rem;
-            margin-top: 3rem;
-            margin-bottom: 2rem;
-            font-size: 1.8rem;
+        h1, h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
         }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-        }
-
-        .card {
-            background: var(--card-bg);
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            overflow: hidden;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid var(--border-color);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        .card-header {
-            background-color: var(--primary-color);
-            color: white;
-            padding: 1rem 1.5rem;
-            font-size: 1.3rem;
-            font-weight: bold;
-        }
-
-        .card-body {
-            padding: 1.5rem;
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .section-block h4 {
-            margin: 0 0 0.3rem 0;
-            color: var(--secondary-color);
-            font-size: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .section-block p {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        footer {
-            background-color: var(--primary-color);
-            color: white;
+        h1 {
             text-align: center;
-            padding: 1.5rem;
-            margin-top: 4rem;
-            font-size: 0.9rem;
+            margin-bottom: 30px;
         }
-
-        @media (max-width: 768px) {
-            .grid {
-                grid-template-columns: 1fr;
-            }
+        .monument {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .monument h3 {
+            margin-top: 0;
+            color: #2980b9;
+        }
+        p {
+            margin: 10px 0;
+        }
+        strong {
+            color: #34495e;
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Monumenti e Centro Storico di Trapani</h1>
-        <p>Guida completa ai monumenti storici e ai luoghi da visitare</p>
-    </header>
+    <h1>Monumenti Centro Storico Trapani</h1>
 
-    <div class="container">
+    <h2>Monumenti Visti</h2>
 
-        <h2 class="section-title">Monumenti Visti nel Centro Storico</h2>
-        
-        <div class="grid">
-            <!-- 1. Fontana di Saturno -->
-            <div class="card">
-                <div class="card-header">1. Fontana di Saturno</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>In Piazza Saturno, una raccolta piazzetta pedonale nel cuore del centro storico di Trapani, a pochi metri da Corso Vittorio Emanuele e di fronte alla Chiesa di Sant'Agostino. Aperta 24 ore su 24 gratuitamente, priva di barriere architettoniche.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Realizzata in marmo con decorazioni barocche, è sormontata dalla statua del dio Saturno con la falce, fondatore della mitica città. Alla base sono scolpiti quattro mostri marini. Valorizzata da illuminazione notturna e restaurata nel 2018.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Edificata nel 1342 per volere della famiglia Chiaramonte per celebrare il primo acquedotto pubblico da Monte Erice. Fu punto di approvvigionamento idrico e incontro sociale per oltre cinque secoli, con rifacimenti nel Sei e Ottocento.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Porta Oscura e Torre dell’Orologio -->
-            <div class="card">
-                <div class="card-header">2. Porta Oscura e Torre dell’Orologio</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Via Torrearsa, 47, all'incrocio con Via Giuseppe Garibaldi (antica Via Rua Grande). Segna il confine tra il nucleo antico (quartiere Casalicchio) e l'espansione medievale, lungo la principale passeggiata pedonale.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>La porta di accesso più antica di Trapani, risalente all'epoca cartaginese (III secolo a.C.). Delle quattro porte originarie, è l'unica rimasta. Nel Medioevo fu sormontata dall'attuale torre civica.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Chiamata "Oscura" per il lungo e stretto passaggio a volta. La facciata ospita uno degli orologi astronomici più antichi d'Europa (1596), composto da due quadranti: il Sole e la Luna.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. Mura di Tramontana -->
-            <div class="card">
-                <div class="card-header">3. Mura di Tramontana</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Via Mura di Tramontana Ovest, lungo il versante costiero settentrionale a picco sul Mar Tirreno. Accessi da Piazza Mercato del Pesce o Via Libertà.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Edificate alla fine del Trecento dagli Aragonesi e potenziate nel Cinquecento da Carlo V per difendere la città dai pirati barbareschi e dalle mareggiate.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Splendida passeggiata panoramica che collega Piazza Ex Mercato del Pesce a Torre di Ligny, offrendo viste su Erice e le Egadi.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 4. Castello di Terra -->
-            <div class="card">
-                <div class="card-header">4. Castello di Terra</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Lungomare Dante Alighieri, angolo Via Osorio, sul lato nord-orientale del centro storico, accanto alla Questura.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Fortezza medievale del XII secolo in epoca normanna, ampliata nel XIII secolo da Giacomo II d'Aragona. Proteggeva l'ingresso del canale navigabile che isolava la città. Adibito a carcere dai Borboni.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Parzialmente demolito negli anni '70 per costruire la Questura, conserva imponenti ruderi della facciata nord-occidentale con torri angolari e cortine in tufo.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 5. Pescheria sul mare -->
-            <div class="card">
-                <div class="card-header">5. Pescheria sul mare (Piazza Ex Mercato del Pesce)</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Piazza Mercato del Pesce, all'estremità orientale delle Mura di Tramontana.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Progettata nel 1874 dall'ingegnere Giovan Battista Talotti come moderno mercato ittico, funzione attiva per quasi un secolo prima del trasferimento al porto nuovo.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Porticato neoclassico con archi a tutto sesto aperti sul mare. Al centro spicca la fontana con la statua di Venere Anadiomene. Oggi ospita eventi culturali e mostre.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 6. Porta Ossuna -->
-            <div class="card">
-                <div class="card-header">6. Porta Ossuna</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Via Porta Ossuna, nel quartiere San Pietro, rivolta verso le banchine del porto commerciale.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Eretta nel 1611 e dedicata al viceré Pietro Girón, duca di Ossuna. Conosciuta anche come Porta Serisso per la leggenda del mercante generoso.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Abbattuta negli anni '60 per esigenze viarie, la chiave di volta originale è oggi custodita al Museo Regionale Agostino Pepoli.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 7. Monumento ai Caduti -->
-            <div class="card">
-                <div class="card-header">7. Monumento ai Caduti</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Piazza Vittorio Veneto, al centro dei giardini pubblici di fronte alla Prefettura.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Commissionato per i caduti della Grande Guerra (1915-1918) e realizzato dallo scultore Antonio Ugo, fu inaugurato nel 1921.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Pilastro verticale con tripode e lampada votiva, completato da un gruppo scultoreo in bronzo (rifatto nel dopoguerra dopo la requisizione del bronzo originale).</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 8. Bastione dell’Impossibile -->
-            <div class="card">
-                <div class="card-header">8. Bastione dell’Impossibile</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Incrocio tra Via XXX Gennaio e Via Bastione, angolo sud-orientale delle mura.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Baluardo difensivo poligonale fatto costruire da Carlo V intorno al 1536 contro le flotte ottomane.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Prende il nome dalle enormi difficoltà tecniche ed economiche legate al terreno acquitrinoso superate tramite palificazioni in legno. Oggi ospita eventi culturali.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 9. Statua di Vittorio Emanuele II -->
-            <div class="card">
-                <div class="card-header">9. Statua di Vittorio Emanuele II</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Piazza Vittorio Emanuele (Piazza Vittoria), sul lato occidentale della piazza.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Commissionata dopo la morte del re (1878) e realizzata dallo scultore Giovanni Duprè, fu inaugurata nel 1882.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Realizzata in marmo di Carrara, raffigura il re in piedi in uniforme militare con grande realismo espressivo.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 10. Fontana del Tritone -->
-            <div class="card">
-                <div class="card-header">10. Fontana del Tritone</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Piazza Vittorio Emanuele, all'estremità orientale, all'imbocco di Via Giovan Battista Fardella.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Costruita nel 1890 per l'inaugurazione del nuovo acquedotto. Arricchita nel 1951 con le sculture in bronzo di Domenico Li Muli.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Rappresenta il dio Tritone con Nereidi e cavalli marini, nota popolarmente come la "fontana con cavallo".</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 11. Torre Carosio -->
-            <div class="card">
-                <div class="card-header">11. Torre Carosio</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Via Carosio, 30, nel cuore della zona pedonale tra Via Torrearsa e le Mura di Tramontana.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Torre di avvistamento del XII secolo (epoca normanna) appartenuta prima ai Martorana e poi ai Carosio, mercanti genovesi.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Conosciuta anticamente come Torre Vecchia o Torre Arsa, è una delle cinque torri raffigurate nello stemma ufficiale del Comune di Trapani.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <h2 class="section-title">Da Visitare</h2>
-
-        <div class="grid">
-            <!-- 1. Torre Peliade / Castello di Mare -->
-            <div class="card">
-                <div class="card-header">1. Torre Peliade / Castello della Colombaia</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Isolotto della Colombaia, all'imboccatura occidentale del porto di Trapani. Visibile da Viale Regina Elena.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Fondato secondo la tradizione nel 260 a.C. da Amilcare Barca durante la Prima Guerra Punica. Potenziato in epoca medievale e borbonica, fu utilizzato come carcere fino al 1965.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Torre ottagonale alta 32 metri circondata da bastioni. Visitabile solo in occasioni straordinarie o tramite escursioni autorizzate.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Statua di Giuseppe Garibaldi -->
-            <div class="card">
-                <div class="card-header">2. Statua di Giuseppe Garibaldi</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Piazza Garibaldi, lungo Viale Regina Elena, di fronte agli imbarcatori per le Isole Egadi.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Realizzata nel 1890 dallo scultore Leonardo Croce grazie a una sottoscrizione pubblica per commemorare l'Unità d'Italia e il passaggio dei Mille.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Statua in marmo bianco che ritrae Garibaldi con poncho e berretto. Sul basamento vi è un leone in bronzo con una targa recante la scritta "Libertà".</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. Torre di Ligny -->
-            <div class="card">
-                <div class="card-header">3. Torre di Ligny</div>
-                <div class="card-body">
-                    <div class="section-block">
-                        <h4>Dove</h4>
-                        <p>Via Torre di Ligny, 37, sulla punta rocciosa estrema occidentale della penisola di Trapani.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Storia</h4>
-                        <p>Edificata tra il 1671 e il 1672 dal viceré Claudio Lamoral su progetto dell'ingegnere Carlos de Grunenbergh per avvistare i corsari barbareschi.</p>
-                    </div>
-                    <div class="section-block">
-                        <h4>Caratteristiche</h4>
-                        <p>Robusta torre quadrata in tufo situata nel punto in cui il Mar Tirreno incontra il Mar Mediterraneo. Ospita il Museo Civico di Preistoria e Archeologia Marina.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+    <div class="monument">
+        <h3>1. Fontana di Saturno</h3>
+        <p><strong>Dove:</strong> La fontana si trova in Piazza Saturno, una raccolta piazzetta pedonale nel cuore del centro storico di Trapani, a pochi metri da Corso Vittorio Emanuele e di fronte alla Chiesa di Sant'Agostino. L'area è aperta 24 ore su 24 gratuitamente e presenta una pavimentazione livellata priva di barriere architettoniche.</p>
+        <p><strong>Caratteristiche:</strong> Realizzata in marmo e arricchita da decorazioni in stile barocco, la struttura è sormontata dalla statua del dio Saturno con la falce, mitico fondatore della città. Alla base della colonna centrale sono scolpiti quattro mostri marini dalle cui bocche sgorgava l'acqua nella vasca inferiore, il tutto valorizzato da un'illuminazione notturna e da un restauro completato nel 2018.</p>
+        <p><strong>Storia:</strong> Edificata nel 1342 per volere della famiglia Chiaramonte, nacque per celebrare il primo acquedotto pubblico che portava acqua potabile dal Monte Erice. Per oltre cinque secoli fu il punto vitale di approvvigionamento idrico e incontro sociale del quartiere, subendo rifacimenti nel Seicento e nell'Ottocento che ne trasformarono l'originario aspetto medievale.</p>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Monumenti di Trapani - Tutti i diritti riservati</p>
-    </footer>
+    <div class="monument">
+        <h3>2. Porta Oscura e Torre dell’Orologio</h3>
+        <p><strong>Dove:</strong> Via Torrearsa, 47, nel pieno cuore pulsante del centro storico di Trapani, esattamente all'incrocio strategico con Via Giuseppe Garibaldi (l'antica Via Rua Grande, asse viario principale della città medievale). Dal punto di vista urbanistico, questo monumento segna il confine storico preciso tra il primitivo nucleo urbano della città — l'antico quartiere Casalicchio di origine punico-romana — e la successiva espansione cittadina medievale sviluppatasi verso est. Si trova lungo la principale passeggiata pedonale e commerciale della città, a brevissima distanza sia da Piazza Saturno che dalla Cattedrale di San Lorenzo e dalle banchine del porto.</p>
+        <p><strong>Storia:</strong> La Porta Oscura vanta il primato di essere la porta di accesso più antica dell'intera città di Trapani. Le sue origini risalgono infatti all'epoca cartaginese, intorno al III secolo a.C., quando i Punici fortificarono la penisola trasformandola in una piazzaforte navale strategica durante la Prima Guerra Punica. Dell'originaria cinta muraria quadrangolare che racchiudeva la città antica esistevano quattro porte principali rivolte verso i punti cardinali, e la Porta Oscura è l'unica rimasta miracolosamente in piedi fino ai giorni nostri. Nel corso del Medioevo, in epoca normanno-aragonese, la struttura subì profondi rifacimenti difensivi e venne sormontata dall'attuale torre civica, trasformandosi nel simbolo stesso dell'identità municipale trapanese.</p>
+        <p><strong>Caratteristiche:</strong> Il monumento deve il curioso appellativo di "Oscura" al lungo, stretto e profondo passaggio coperto con volta a botte che attraversa la base della torre, un tempo molto buio e suggestivo, sulle cui pareti interne sono ancora oggi murate antiche lapidi commemorative e iscrizioni storiche della città. La facciata esterna della torre ospita uno degli orologi astronomici più antichi e affascinanti d'Europa, ricostruito nel 1596 dall'orafo e maestro meccanico trapanese Giuseppe Mennella sopra un meccanismo medievale preesistente. L'orologio è composto da due grandi quadranti circolari sovrapposti in pietra e piombo: il quadrante inferiore, detto del Sole, indica le ore del giorno, il moto apparente dell'astro attraverso i dodici segni dello Zodiaco, gli equinozi e i solstizi; il quadrante superiore, detto della Luna, segnala con straordinaria precisione le fasi lunari e l'età del satellite.</p>
+    </div>
+
+    <div class="monument">
+        <h3>3. Mura di Tramontana</h3>
+        <p><strong>Dove:</strong> Via Mura di Tramontana Ovest. Questa imponente cinta bastionata si sviluppa lungo l'intero versante costiero settentrionale della penisola del centro storico, affacciandosi direttamente a picco sulle acque del Mar Tirreno. Gli accessi pedonali più comodi e scenografici per salire sul camminamento sopraelevato si trovano all'estremità orientale presso Piazza Mercato del Pesce, oppure lungo il tratto occidentale risalendo da Via Libertà e da Via San Francesco d'Assisi. Costeggiano tutto il quartiere antico parallelo a Corso Vittorio Emanuele, fungendo da confine naturale tra il tessuto abitativo del centro storico e il mare aperto a nord.</p>
+        <p><strong>Storia:</strong> Le prime cortine murarie lungo questo versante furono edificate alla fine del Trecento sotto la dominazione degli Aragonesi per proteggere il fianco settentrionale dell'abitato. Tuttavia, fu nel Cinquecento, per volontà dell'imperatore Carlo V d'Asburgo, che le fortificazioni vennero radicalmente potenziate, ispessite e dotate di moderni bastioni angolari. Questo imponente intervento di ingegneria militare si rese indispensabile per difendere Trapani dalle continue e devastanti incursioni delle flotte dei pirati barbareschi guidate da corsari come il Barbarossa e Dragut, oltre che per proteggere gli edifici del centro dalla violenza delle mareggiate invernali provenienti da nord-ovest.</p>
+        <p><strong>Caratteristiche:</strong> Oggi le Mura di Tramontana costituiscono una delle passeggiate pedonali più amate, panoramiche e suggestive dell'intera Sicilia occidentale. Il tracciato collega idealmente Piazza Ex Mercato del Pesce alla punta estrema di Torre di Ligny, snodandosi lungo il profilo costiero e toccando i resti di antiche opere difensive come il Bastione Conca (ai cui piedi si apre una celebre e frequentatissima spiaggia libera cittadina) e il Bastione Imperiale, noto anche come Bastione di Sant'Anna. Passeggiando lungo i parapetti in tufo si gode di una vista ininterrotta a 180 gradi che spazia dal profilo imponente del Monte Erice alle spalle fino all'arcipelago delle Isole Egadi (Favignana e Levanzo) all'orizzonte, offrendo scorci indimenticabili soprattutto all'ora del tramonto.</p>
+    </div>
+
+    <div class="monument">
+        <h3>4. Castello di Terra</h3>
+        <p><strong>Dove:</strong> Lungomare Dante Alighieri, angolo Via Osorio, sul lato nord-orientale del centro storico di Trapani. La fortezza sorgeva in una posizione geografica assolutamente strategica, fungendo da cerniera difensiva tra il nucleo antico della penisola e la terraferma verso est. Oggi i suoi imponenti resti sono incastonati nel tessuto urbano moderno, immediatamente accanto al palazzo della Questura di Trapani e a pochi passi dall'estremità orientale di Corso Italia e da Piazza Mercato del Pesce.</p>
+        <p><strong>Storia:</strong> L'imponente fortezza medievale fu edificata nel XII secolo in epoca normanna sui resti di preesistenti strutture fortificate di origine punica, e venne successivamente ampliata e rafforzata dal re Giacomo II d'Aragona nel corso del XIII secolo. Il suo ruolo militare era vitale per la sopravvivenza della città: il castello sorgeva infatti a guardia dell'ingresso di un antico fossato artificiale navigabile che metteva in comunicazione il porto meridionale con il Mar Tirreno a nord. Questo canale d'acqua isolava completamente il centro storico dal resto del territorio, trasformando Trapani in una vera e propria isola fortificata imprendibile via terra. Nell'Ottocento, venuta meno la funzione difensiva medievale, l'edificio fu riadattato dai Borboni a caserma e prigione militare.</p>
+        <p><strong>Caratteristiche:</strong> Nel corso degli anni Settanta del Novecento il monumento subì una gravissima menomazione urbanistica, venendo parzialmente demolito per lasciare spazio alla costruzione dell'attuale edificio della Questura. Nonostante questa perdita, il Castello di Terra conserva ancora oggi gli imponenti ruderi della facciata nord-occidentale, caratterizzata da massicce torri angolari, feritoie di avvistamento, camminamenti di ronda e possenti cortine murarie costruite in conci di tufo locale. Negli ultimi anni l'intera area archeologica e monumentale è stata interessata da importanti progetti di consolidamento, scavo e valorizzazione finalizzati a renderne nuovamente visitabili e fruibili gli ambienti interni e i passaggi storici.</p>
+    </div>
+
+    <div class="monument">
+        <h3>5. Pescheria sul mare (Piazza Ex Mercato del Pesce)</h3>
+        <p><strong>Dove:</strong> Piazza Mercato del Pesce, situata esattamente all'estremità orientale delle Mura di Tramontana, nel punto geografico in cui la costa settentrionale piega verso il Lungomare Dante Alighieri. La piazza si trova a pochi passi dall'incrocio con Corso Italia e dal Castello di Terra, rappresentando una naturale porta d'ingresso panormamica sul mare per chi proviene dal centro storico o dal lungomare nord.</p>
+        <p><strong>Storia:</strong> Questa elegante piazza semicircolare affacciata sull'acqua fu progettata nel 1874 dall'ingegnere trapanese Giovan Battista Talotti. L'opera nacque dall'esigenza dell'amministrazione post-unitaria di dotare la città di una struttura moderna, igienica, coperta e riparata dalle intemperie dove concentrare la tradizionale vendita mattutina del pesce fresco appena sbarcato dalle paranze. Per quasi un secolo questo luogo fu il cuore pulsante del commercio ittico cittadino, finché nella seconda metà del Novecento, per ragioni logistiche e igienico-sanitarie legate all'espansione urbana, l'attività del mercato del pesce venne definitivamente trasferita nella nuova area portuale di Via Cristoforo Colombo.</p>
+        <p><strong>Caratteristiche:</strong> L'architettura della piazza è celebre per il suo scenografico porticato neoclassico composto da una sequenza armoniosa di archi a tutto sesto che si aprono direttamente verso il Mar Tirreno, permettendo alla brezza marina e alla luce del sole di invadere l'intero spazio. Sotto le volte del porticato erano un tempo allineati i banconi in marmo dove i pescatori esponevano il pescato. Al centro dell'emiciclo spicca una fontana circolare sormontata dalla statua in marmo bianco della dea Venere Anadiomene, raffigurata nell'atto di emergere dalle acque a simboleggiare il legame millenario tra Trapani e il mare. Oggi la piazza è interamente pedonale ed è diventata uno dei salotti culturali più suggestivi della città, ospitando regolarmente concerti estivi, mostre d'arte, cinema all'aperto e rassegne gastronomiche.</p>
+    </div>
+
+    <div class="monument">
+        <h3>6. Porta Ossuna</h3>
+        <p><strong>Dove:</strong> Via Porta Ossuna, nel cuore dello storico e popoloso quartiere San Pietro, situato nel quadrante sud-orientale del centro storico a sud di Corso Vittorio Emanuele. L'antica porta sorgeva lungo il lato della città rivolto verso le banchine del porto commerciale e peschereccio, in una zona caratterizzata da vicoli stretti, cortili storici e antiche chiese barocche.</p>
+        <p><strong>Storia:</strong> Si trattava di una delle principali porte urbiche della cinta muraria meridionale di Trapani, fatta erigere nel 1611 e solennemente dedicata al viceré spagnolo Pietro Girón, duca di Ossuna, allora governatore della Sicilia. Nella memoria e nella tradizione orale dei trapanesi era tuttavia conosciuta soprattutto come Porta Serisso, dal nome di un mercante protagonista di una celebre leggenda popolare locale. Si racconta infatti che Serisso ospitò con grande generosità un misterioso viandante povero bussato alla sua porta; quest'ultimo, prima di ripartire, per sdebitarsi gli rivelò il luogo segreto in cui era sepolto un ingente tesoro (oppure la formula alchemica per trasformare i metalli vili in oro), permettendo al mercante di accumulare immense ricchezze.</p>
+        <p><strong>Caratteristiche:</strong> Dal punto di vista urbanistico, la porta metteva in comunicazione diretta l'abitato del quartiere San Pietro con l'area portuale e si trovava in perfetto asse prospettico con la vicina Porta Botteghelle. Purtroppo la struttura architettonica originale fu abbattuta agli inizi degli anni Sessanta del Novecento nell'ambito degli interventi di sventramento e ammodernamento della viabilità cittadina del dopoguerra. Sebbene il varco murario non sia più fisicamente esistente, il suo ricordo rimane vivo nella toponomastica della via, mentre la pregevole chiave di volta originale scolpita in pietra è stata salvata ed è oggi custodita ed esposta presso il Museo Regionale Agostino Pepoli.</p>
+    </div>
+
+    <div class="monument">
+        <h3>7. Monumento ai Caduti</h3>
+        <p><strong>Dove:</strong> Piazza Vittorio Veneto, collocato esattamente al centro dei giardini pubblici alberati situati di fronte all'imponente Palazzo del Governo (sede della Prefettura e della Libero Consorzio Comunale di Trapani). Dal punto di vista urbanistico, la piazza occupa uno spazio strategico compreso tra Corso Italia, Via Garibaldi e Viale Regina Margherita, fungendo da vero e proprio ingresso monumentale al centro storico per chi proviene dalla parte moderna della città o dalla stazione ferroviaria. È facilmente raggiungibile a piedi da Piazza Vittorio Emanuele in meno di due minuti e rappresenta un punto di snodo centrale per la viabilità e le passeggiate cittadine.</p>
+        <p><strong>Storia:</strong> Il monumento fu commissionato all'indomani della fine della Grande Guerra per onorare e perpetuare la memoria dei numerosi soldati trapanesi caduti sui vari fronti del conflitto tra il 1915 e il 1918. La progettazione e la realizzazione dell'opera furono affidate allo scultore palermitano Antonio Ugo, uno dei più autorevoli protagonisti della scultura monumentale siciliana tra la fine dell'Ottocento e i primi decenni del Novecento. L'inaugurazione ufficiale avvenne nel 1921 alla presenza delle massime autorità civili, militari e religiose della provincia, trasformando immediatamente l'area nel luogo simbolo delle commemorazioni patriottiche e civiche della città di Trapani.</p>
+        <p><strong>Caratteristiche:</strong> L'opera presenta una struttura architettonica verticale slanciata ed elegante, composta da un alto pilastro basamentale rivestito in pietra e marmo, sulla cui sommità poggia un tripode classico sormontato da una lampada votiva perenne. Alla base del pilastro si sviluppa un intenso e drammatico gruppo scultoreo allegorico in bronzo che raffigura una Vittoria alata nell'atto di sorreggere, confortare e incoronare un soldato morente. È interessante sapere che l'attuale gruppo scultoreo in bronzo è una fedele ricostruzione realizzata nel secondo dopoguerra: il bronzo originale del 1921 venne infatti requisito e fuso durante la Seconda Guerra Mondiale per necessità belliche legate alla produzione di armamenti.</p>
+    </div>
+
+    <div class="monument">
+        <h3>8. Bastione dell’Impossibile</h3>
+        <p><strong>Dove:</strong> Incrocio tra Via XXX Gennaio e Via Bastione, in corrispondenza dell'angolo sud-orientale dell'antica cinta muraria cittadina. Questa posizione segna il limite fisico della città vecchia nel punto in cui il tessuto storico guarda verso il porto commerciale, la stazione ferroviaria e l'area delle antiche saline di Trapani. Si trova a pochissima distanza da Piazza Vittorio Emanuele e da Corso Italia, rappresentando il vertice orientale del lungomare meridionale della penisola trapanese.</p>
+        <p><strong>Storia:</strong> Si tratta di un imponente baluardo difensivo a pianta poligonale fatto costruire dall'imperatore Carlo V d'Asburgo nella prima metà del XVI secolo (intorno al 1536), nell'ambito del vasto piano di ammodernamento delle fortificazioni costiere del Regno di Sicilia voluto per contrastare la crescente minaccia delle flotte ottomane. L'opera costituiva il vertice strategico sud-orientale dell'intero sistema bastionata di Trapani, progettato secondo i nuovi criteri dell'architettura militare rinascimentale per resistere ai colpi delle moderne artiglierie da fuoco e proteggere l'accesso alla città dal lato di terra e dalla laguna salmastra.</p>
+        <p><strong>Caratteristiche:</strong> Il monumento deve il suo singolare e celebre nome — "dell'Impossibile" — alle enormi difficoltà tecniche incontrate dai progettisti e dalle maestranze durante la sua edificazione. Il terreno costiero in quel preciso punto era infatti talmente acquitrinoso, fangoso e instabile a causa delle infiltrazioni marine da causare continui cedimenti delle fondamenta, rendendo l'opera ingegneristica quasi irrealizzabile per le tecnologie dell'epoca. L'ostacolo venne superato grazie a complesse e profonde palificazioni in legno infisse nel fango; oggi, dopo secoli di utilizzo militare e successivo abbandono, la possente struttura a scarpa in conci di tufo è stata recuperata e ospita spazi culturali, mostre d'arte ed eventi.</p>
+    </div>
+
+    <div class="monument">
+        <h3>9. Statua di Vittorio Emanuele II</h3>
+        <p><strong>Dove:</strong> Piazza Vittorio Emanuele, chiamata familiarmente da tutti i trapanesi Piazza Vittoria. Il monumento è posizionato sul lato occidentale della grande piazza-giardino, con lo sguardo rivolto direttamente verso l'ingresso del centro storico (in direzione di Piazza Vittorio Veneto e Corso Italia). Questa collocazione assume un forte valore simbolico e urbanistico, poiché la piazza funge da cerniera storica tra la città antica racchiusa nelle mura e la grande espansione ottocentesca moderna sviluppatasi lungo l'asse rettilineo di Via Giovan Battista Fardella.</p>
+        <p><strong>Storia:</strong> Il monumento fu commissionato dall'amministrazione comunale di Trapani subito dopo la scomparsa del sovrano, avvenuta nel gennaio 1878, con l'intento di celebrare il primo Re d'Italia e il compimento del processo risorgimentale dell'Unità nazionale. La realizzazione della statua fu affidata a uno dei più grandi maestri della scultura italiana dell'Ottocento, il toscano Giovanni Duprè, che portò a termine il lavoro poco prima della sua morte. L'opera venne solennemente inaugurata nel 1882 alla presenza delle autorità cittadine e di una grande folla, diventando subito il fulcro monumentale della nuova piazza.</p>
+        <p><strong>Caratteristiche:</strong> La scultura è realizzata interamente in pregiato marmo bianco di Carrara e poggia su un alto e solenne piedistallo modanato in pietra, arricchito da iscrizioni commemorative che ricordano le tappe dell'unificazione italiana. Il sovrano è raffigurato in piedi, a figura intera e in posa fiera e autorevole, con indosso l'alta uniforme militare da generale, le decorazioni al petto e la mano sinistra poggiata sull'elsa della sciabola. La modellazione accademica di Duprè conferisce al volto e al panneggio del mantello un notevole realismo espressivo, rendendola una delle migliori sculture celebrative ottocentesche presenti in Sicilia occidentale.</p>
+    </div>
+
+    <div class="monument">
+        <h3>10. Fontana del Tritone</h3>
+        <p><strong>Dove:</strong> Piazza Vittorio Emanuele, situata all'estremità orientale della grande piazza-giardino, esattamente all'imbocco della commerciale Via Giovan Battista Fardella. Dal punto di vista prospettico, la fontana è posizionata in perfetto asse simmetrico di fronte alla statua di Vittorio Emanuele II, chiudendo scenograficamente il lato est della piazza e accogliendo chi arriva dalla città nuova verso il centro storico.</p>
+        <p><strong>Storia:</strong> La fontana venne costruita originariamente nel 1890 su forte impulso del celebre statista, deputato e ministro trapanese Nunzio Nasi. L'opera nacque per festeggiare solennemente un evento storico atteso da decenni dalla cittadinanza: l'inaugurazione del nuovo acquedotto pubblico proveniente dalle sorgenti dei "Dammusi", un'infrastruttura idraulica fondamentale che risolse finalmente gli atavici problemi di approvvigionamento idrico della Trapani moderna in rapida espansione urbanistica.</p>
+        <p><strong>Caratteristiche:</strong> Nella sua configurazione originaria ottocentesca, il monumento presentava una semplice ma elegante vasca ottagonale in pietra con getti d'acqua centrali. Solo molti decenni dopo, nel 1951, l'amministrazione comunale decise di arricchire la vasca affidando allo scultore trapanese Domenico Li Muli la realizzazione di un monumentale e dinamico gruppo scultoreo in bronzo di ispirazione mitologica. L'opera raffigura il dio marino Tritone nell'atto di soffiare nella buccina, circondato da Nereidi e da vigorosi cavalli marini impennati tra i giochi d'acqua e gli spruzzi; proprio la presenza di queste imponenti figure equine ha valso al monumento il popolarissimo soprannome locale di "fontana con cavallo".</p>
+    </div>
+
+    <div class="monument">
+        <h3>11. Torre Carosio</h3>
+        <p><strong>Dove:</strong> Via Carosio, 30, nel cuore pulsante della zona pedonale del centro storico di Trapani. L'edificio si trova lungo una traversa stretta e parallela vicinissima a Via Torrearsa, esattamente a metà strada tra le banchine del porto peschereccio a sud e la passeggiata panoramica delle Mura di Tramontana a nord. È inserita in un tessuto urbano denso di vicoli medievali, palazzi nobiliari, botteghe artigiane e locali storici, a pochi passi da Corso Vittorio Emanuele.</p>
+        <p><strong>Storia:</strong> Si tratta di un'antichissima torre di avvistamento e difesa risalente al XII secolo (epoca normanna), edificata originariamente a guardia del primitivo perimetro urbano interno per proteggere la città dagli assalti improvvisi. Nei secoli successivi, con il progressivo ampliamento delle mura cittadine e la perdita della funzione strettamente militare, attorno al nucleo massiccio della torre furono costruiti diversi corpi di fabbrica e ambienti residenziali che diedero vita a un elegante palazzo nobiliare. L'edificio appartenne dapprima alla nobile famiglia Martorana e successivamente ai Carosio, una facoltosa dinastia di commercianti di origine genovese stabilitasi a Trapani.</p>
+        <p><strong>Caratteristiche:</strong> Citata nelle cronache storiche antiche con gli appellativi di Torre Vecchia o Torre Arsa (a seguito di un grave incendio che ne annerì profondamente le pietre esterne), è unanimemente riconosciuta dagli storici locali come una delle cinque torri araldiche raffigurate nello stemma ufficiale del Comune di Trapani. La massiccia base medievale costruita in conci squadrati di tufo è tuttora perfettamente visibile e inglobata nella struttura dell'edificio storico (che al piano terra ospita uno storico locale cittadino), mentre la sua denominazione antica ha dato origine al nome della vicinissima e celebre Via Torrearsa.</p>
+    </div>
+
+    <h2>Da Visitare</h2>
+
+    <div class="monument">
+        <h3>1. Torre Peliade / Castello di Mare (Castello della Colombaia)</h3>
+        <p><strong>Dove:</strong> Isolotto della Colombaia, situato esattamente all'imboccatura occidentale del porto di Trapani, a breve distanza dalla punta estrema della penisola cittadina. Dalla terraferma è possibile ammirarlo e fotografarlo da distanza molto ravvicinata percorrendo tutto Viale Regina Elena verso ovest fino alla banchina di Via Catulo Lutazio, nella zona della Capitaneria di Porto e dell'imbarco degli aliscafi per le Isole Egadi. La sua sagoma inconfondibile domina l'intero specchio d'acqua portuale ed è visibile da quasi ogni punto costiero della città.</p>
+        <p><strong>Storia:</strong> Rappresenta uno dei monumenti più antichi, carichi di fascino e simbolici dell'intera Sicilia occidentale. Secondo la tradizione storica tramandata dallo storico greco Diodoro Siculo, la prima fortificazione sull'isolotto — chiamato anticamente Peliade — fu eretta intorno al 260 a.C. dal generale cartaginese Amilcare Barca durante le fasi cruciali della Prima Guerra Punica, per poi essere conquistata dai Romani dopo la celebre battaglia delle Egadi del 241 a.C. Nel corso dei secoli il forte fu ricostruito in epoca medievale sotto Svevi e Aragonesi, potenziato nel Cinquecento sotto Carlo V per difendere l'ingresso del porto e infine adibito a carcere borbonico e penitenziario statale dal 1821 fino al 1965.</p>
+        <p><strong>Caratteristiche:</strong> Il complesso fortificato è dominato da una maestosa torre a pianta ottagonale alta circa 32 metri, articolata su quattro livelli interni sovrapposti collegati da scale in pietra, circondata da possenti bastioni, cisterne e cortine murarie che sorgono direttamente sugli scogli affioranti. Il nome Colombaia deriva dalla tradizione mitologica secondo cui l'isola era sacra alla dea Venere Ericina e ospitava stormi di colombe bianche a lei consacrate. Poiché sorge su un isolotto staccato dalla terraferma ed è stato oggetto di lunghi lavori di consolidamento strutturale, l'accesso interno è consentito esclusivamente in occasione di aperture straordinarie (come le Giornate FAI) o tramite escursioni guidate in barca autorizzate dal porto.</p>
+    </div>
+
+    <div class="monument">
+        <h3>2. Statua di Giuseppe Garibaldi</h3>
+        <p><strong>Dove:</strong> Piazza Garibaldi, lungo Viale Regina Elena, il grande lungomare che costeggia il porto commerciale e turistico del centro storico di Trapani. Il monumento è posizionato esattamente di fronte alla banchina d'imbarco dei traghetti e degli aliscafi diretti alle Isole Egadi e sorge proprio accanto allo storico edificio in stile liberty del Casino delle Palme. È una tappa obbligata per chiunque passeggi lungo il fronte portuale tra Via Torrearsa e la punta occidentale della città.</p>
+        <p><strong>Storia:</strong> Il monumento fu commissionato dalla cittadinanza trapanese tramite sottoscrizione pubblica e realizzato nel 1890 dallo scultore locale Leonardo Croce. L'opera nacque con l'intento di celebrare la figura eroica di Giuseppe Garibaldi e di commemorare lo storico sbarco dei Mille avvenuto nella vicina Marsala l'11 maggio 1860, ricordando il passaggio delle camicie rosse nel territorio trapanese e il contributo offerto dai volontari locali all'impresa risorgimentale che portò all'Unità d'Italia.</p>
+        <p><strong>Caratteristiche:</strong> L'opera è costituita da una statua a figura intera scolpita in pregiato marmo bianco di Carrara, poggiata su un alto e solenne piedistallo in pietra lavorata con modanature classiche. Garibaldi è ritratto in piedi, in posa fiera, solenne e contemplativa, con indosso il celebre poncho, la camicia rossa e il berretto, con lo sguardo rivolto intenzionalmente verso il porto e il mare aperto da cui era giunto. Sul fronte del basamento spicca un espressivo leone in bronzo con le fauci spalancate in atto di ruggire, che poggia una zampa su una targa recante la significativa iscrizione commemorativa "Libertà".</p>
+    </div>
+
+    <div class="monument">
+        <h3>3. Torre di Ligny</h3>
+        <p><strong>Dove:</strong> Via Torre di Ligny, 37, situata esattamente sulla punta rocciosa estrema occidentale della penisola a forma di falce di Trapani. Si raggiunge comodamente a piedi con una suggestiva passeggiata panoramica di circa 15–20 minuti dal cuore del centro storico, proseguendo oltre la fine delle Mura di Tramontana lungo una stretta lingua di scogli e banchina battuta dalle onde, oppure costeggiando il porto fino al termine di Viale Regina Elena.</p>
+        <p><strong>Storia:</strong> La torre fu fatta edificare tra il 1671 e il 1672 per volere del viceré spagnolo Claudio Lamoral, principe di Ligny (da cui prende il nome), su progetto dell'ingegnere militare fiammingo Carlos de Grunenbergh. La costruzione rientrava nel grande sistema difensivo di torri costiere di avvistamento del Regno di Sicilia e aveva lo scopo strategico di sorvegliare costantemente il tratto di mare antistante per segnalare tempestivamente, tramite fuochi e fumate, l'arrivo delle flotte dei corsari barbareschi provenienti dal Nord Africa.</p>
+        <p><strong>Caratteristiche:</strong> Costruita interamente con massicci conci di tufo locale, si presenta come una robusta torre a pianta quadrata con base troncopiramidale, spessi muri a scarpa e quattro caratteristiche garitte angolari di guardia sul terrazzo superiore. Sorge nel punto geografico simbolico in cui le acque del Mar Tirreno incontrano quelle del Mar Mediterraneo (Canale di Sicilia). Al suo interno ospita oggi il Museo Civico di Preistoria e Archeologia Marina (con reperti preistorici, anfore puniche e romane, ancore in piombo ed elmi in bronzo recuperati dai fondali della battaglia delle Egadi), mentre dalla sua terrazza panoramica si gode una vista a 360° su Monte Erice, sul profilo a falce di Trapani, sulla Colombaia e sulle Isole Egadi, particolarmente spettacolare all'ora del tramonto.</p>
+    </div>
 
 </body>
 </html>
